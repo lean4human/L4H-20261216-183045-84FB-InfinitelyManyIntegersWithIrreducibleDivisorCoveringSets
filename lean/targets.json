@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-183045-84FB-InfinitelyManyIntegersWithIrreducibleDivisorCoveringSets",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0434e0980a441ae742dd8f5b2c0454748e4008ccbbfeff31379aced46b06564c",
+      "source": {
+        "revision": "195677768f6c7b76cadc7fe49dd3143921fd931c",
+        "path": "README.md",
+        "sha256": "b99ac16f04397d2292a30f276d91bc172f28cd9a96c818e02f0c583f3ba84945",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 2, printed p. 95 (PDF p. 7), the question about the divisors of an integer and the preceding definition of a covering set. Display (1) begins on printed p. 94.",
+        "prior_credit": "Erdős gives twelve as an example. Zhi-Wei Sun proves the affirmative answer in On covering numbers, Theorem 1.4(i) and Corollary 1.3. For every odd prime, the product of that prime and two raised to one less than the prime supplies an example."
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many positive integers $n$ for which the set $D_n=\\{d\\in\\mathbb{Z}_{>0}: d>1,\\ d\\mid n\\}$ of all divisors of $n$ greater than one is an irreducible covering set?",
+          "title": "Erdős’s infinitude question for irreducible covering sets of divisors",
+          "value": "The Lean statement expresses the infinitude claim using a covering property of the moduli. It requires that every proper subset fail to cover the integers even when its residue classes can be chosen anew."
+        },
+        "zh": {
+          "statement": "是否存在无穷多个正整数 $n$，使得 $n$ 的所有大于一的约数所组成的集合 $D_n=\\{d\\in\\mathbb{Z}_{>0}: d>1,\\ d\\mid n\\}$ 是不可约覆盖模数集？",
+          "title": "Erdős 关于约数构成不可约覆盖模数集的无穷性问题",
+          "value": "Lean 命题把原问表述为关于模数集合的无穷性命题。不可约性要求每个真子集即使重新选择剩余类，也无法覆盖全体整数。"
+        }
+      }
+    }
+  }
 }
